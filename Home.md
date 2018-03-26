@@ -1,7 +1,7 @@
 
 # 0. Research
 - [ ] Git, svn: get a general idea of their file sys implementation, though ours won't be nearly as complex (and won't be distributed)
-VMS for versioning.
+- [ ] VMS for versioning.
 
 # 1. Design Decision: Metadata and Namespace
 - [ ] metadata and namespace data structure(s)
