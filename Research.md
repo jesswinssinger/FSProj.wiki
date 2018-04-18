@@ -52,8 +52,8 @@ versions:
 1.2.3
 
 
-
 will create 1.2.2.1
+
 ---------------------------------------------
 
 example 3: not at most recent changes in branch AND another version from the current version
