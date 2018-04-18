@@ -25,38 +25,67 @@ If it doesn't exist just add 1 to the last integer in the current path, create t
 
 example 1: at most recent changes on branch
 
+
+
 versions:
+
 ...
+
 1.2.2 <- current version number set by setxattr on the supersdir
+
 1.1.2
 
 going to save would write to 1.2.3
 
+
+----------------------------------------------
 example 2: not at most recent changes in branch
 
+
+
 versions:
+
 ...
+
 1.2.2 <- current version number set by setxattr 
+
 1.2.3
 
+
+
 will create 1.2.2.1
+---------------------------------------------
 
 example 3: not at most recent changes in branch AND another version from the current version
 
+
 versions:
+
 ...
+
 1.2.2 <- current version number set by setxattr
+
 1.2.2.1
+
 1.2.3
+
 
 will create 1.2.2.0.1 as the next child from 1.2.2 when a write occurs.
 
+
 Continuing, if we were to revert again to version 1.2.2, the state would be as follows:
 
+
 ...
+
 1.2.2 <- current version
+
 1.2.2.1
+
 1.2.2.0.1
+
 1.2.3
+
+
 
 another write would create 1.2.2.0.0.1
